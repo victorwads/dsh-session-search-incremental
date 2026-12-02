@@ -12,7 +12,7 @@ const manifest = JSON.parse(
 );
 
 test("declared DSH target matches the installed test dependencies", () => {
-  assert.equal(manifest.engines.dsh, "0.2.3-alpha.2");
+  assert.equal(manifest.engines.dsh, "0.2.3-alpha.3");
   assert.equal(
     manifest.version,
     manifest.engines.dsh,
@@ -27,7 +27,7 @@ test("declared DSH target matches the installed test dependencies", () => {
   }
   assert.equal(
     manifest.peerDependencies["@deepseek-ai/cordis"],
-    "~4.2.0-alpha.1",
+    "~4.2.0-alpha.2",
   );
   for (const name of [
     "@deepseek-ai/cordis",

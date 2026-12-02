@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3-alpha.3
+
+- Match DSH 0.2.3-alpha.3 and its Cordis peer range; document installation with an exact version.
+
 ## 0.2.3-alpha.2
 
 - Align the plugin version and DSH compatibility declaration to 0.2.3-alpha.2; update DSH peers to the official dependency set and the Cordis peer to ~4.2.0-alpha.1.
