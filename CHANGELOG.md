@@ -1,5 +1,9 @@
 # Changelog
 
+## Discontinued
+
+- DSH ships native session full-text search since 0.4.0-alpha.2. Uninstall this plugin (see README); the repository is archived and no further releases are planned.
+
 ## 0.2.3-alpha.3
 
 - Match DSH 0.2.3-alpha.3 and its Cordis peer range; document installation with an exact version.
